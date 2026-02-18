@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 public class FixedSingleDiceShaker implements DiceShaker {
 
  private final int[] shakes = new int [] {

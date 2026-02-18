@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 import java.util.Random;
 
 public class RandomSingleDiceShaker implements DiceShaker {

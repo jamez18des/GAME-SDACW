@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 public class ConcreteSingleDiceShaker extends AbstractDiceShaker {
     @Override
     public boolean hasNext() {

@@ -1,4 +1,4 @@
-import java.util.Random;
+package com.lab.weektwo;
 
 public class RandomDoubleDiceShaker implements DiceShaker {
     private final DiceShaker shaker = new RandomSingleDiceShaker();

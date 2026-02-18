@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 public class Main {
 
     public static void main(String[] args) {

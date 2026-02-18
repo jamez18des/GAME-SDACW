@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 public class ConcreteDoubleDiceShaker extends AbstractDiceShaker {
 
         @Override

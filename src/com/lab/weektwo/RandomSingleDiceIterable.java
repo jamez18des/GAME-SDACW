@@ -1,3 +1,5 @@
+package com.lab.weektwo;
+
 import java.util.Iterator;
 import java.util.Random;
 
