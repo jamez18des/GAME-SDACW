@@ -1,3 +1,4 @@
 public interface DiceShaker {
-    int next ();
+    boolean hasNext(); //is there another value available
+    int next();
 }
